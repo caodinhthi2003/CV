@@ -108,7 +108,7 @@
       letter-spacing: -0.025em;
     }
 
-    .role { margin-top: 4px; color: var(--gold); font-size: 1.0625rem; font-weight: 600; }
+    .side .role { margin-top: 4px; color: var(--gold); font-size: 1.0625rem; font-weight: 600; }
     .contact { margin-top: 16px; color: var(--soft); font-size: 0.9375rem; }
     .contact li { display: flex; align-items: center; gap: 10px; min-height: 32px; }
     .contact a { display: inline-flex; align-items: center; min-height: 32px; }
@@ -159,14 +159,14 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 28px;
-      padding: 84px 48px 44px;
+      gap: 22px;
+      padding: 72px 48px 36px;
     }
 
     .main p, dd { color: var(--muted); }
     .intro { font-size: 1.0625rem; }
 
-    dl div { display: grid; grid-template-columns: 160px 1fr; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+    dl div { display: grid; grid-template-columns: 160px 1fr; gap: 16px; padding: 6px 0; border-bottom: 1px solid var(--rule); }
     dl div:last-child { border-bottom: 0; padding-bottom: 0; }
     dt { font-weight: 600; }
 
@@ -176,6 +176,7 @@
     .products { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 12px; }
     .products li { display: flex; align-items: center; gap: 8px; }
     .product-icon { width: 30px; height: 30px; }
+    .role + .role { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--rule); }
 
     .lang { position: absolute; z-index: 1; top: 20px; right: 48px; min-height: 44px; border: 0; background: none; cursor: pointer; }
     .lang span {
@@ -220,8 +221,9 @@
       .side { padding: 32px 36px 24px; }
       .side section { margin-top: 16px; }
       .chip { margin-bottom: 24px; }
-      .main { padding: 72px 48px 32px; gap: 20px; }
-      dl div { padding: 5px 0; }
+      .main { padding: 64px 48px 26px; gap: 16px; }
+      dl div { padding: 4px 0; }
+      .role + .role { margin-top: 12px; padding-top: 12px; }
     }
 
     @media screen and (max-width: 860px) {
@@ -296,9 +298,43 @@
       </section>
       <section>
         <h2><span data-vi="Kinh nghiệm">Experience</span><i></i></h2>
-        <div class="job"><h3 data-vi="Kỹ sư thiết kế phần cứng">Hardware Design Engineer</h3><p>04/2025 - 05/2026</p></div>
-        <p class="company" data-vi="Công ty CP Karofi Việt Nam">Karofi Vietnam JSC</p>
-        <ul class="products">
+        <div class="role">
+          <div class="job"><h3 data-vi="Kỹ sư hệ thống nhúng">Embedded Systems Engineer</h3><p data-vi="06/2026 - nay">06/2026 - now</p></div>
+          <p class="company" data-vi="Công ty CP Vietsol">Vietsol JSC</p>
+          <ul class="products">
+            <li><svg class="product-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                      <path d="M8 29 L30 25 L33 27 V29 L30 31 L8 35 L5 33 V31 Z" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M5 35 H35 M30 31 V35" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" />
+                      <path d="M29 25 L32 13 M31 19 H20 L18 21" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M22 12 L33 6 L35 11 L25 16 Z" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="8.5" cy="32" r="1.6" fill="#e8bd4a" />
+                      <circle cx="29.5" cy="28" r="1.6" fill="#e8bd4a" />
+                      <circle cx="28.5" cy="11" r="1.5" fill="#e8bd4a" />
+                    </svg><span data-vi="Máy chạy bộ">Treadmill</span></li>
+            <li><svg class="product-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                      <path d="M9 31 H5 V20 H23 V31 H15" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M23 22 H30 L34 26 V31 H32 M26 31 H23" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="12" cy="31.5" r="3" stroke="#0f2fa8" stroke-width="1.8" />
+                      <circle cx="29" cy="31.5" r="3" stroke="#0f2fa8" stroke-width="1.8" />
+                      <path d="M9 20 V15 L10 14 H18 L19 15 V20" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M14 14 V10" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" />
+                      <path d="M10.5 7.5 A4.5 4.5 0 0 1 17.5 7.5 M8 5.2 A8 8 0 0 1 20 5.2" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" />
+                      <circle cx="14" cy="17" r="1.5" fill="#e8bd4a" />
+                      <circle cx="14" cy="10" r="1.6" fill="#e8bd4a" />
+                    </svg><span>FleetBox AI</span></li>
+            <li><svg class="product-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                      <path d="M20 22 C20 22 26.5 16 26.5 11.5 A6.5 6.5 0 1 0 13.5 11.5 C13.5 16 20 22 20 22 Z" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="20" cy="11.5" r="2.4" fill="#e8bd4a" />
+                      <path d="M8 25 H32 V34 L30 35 H10 L8 34 Z" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M8 25 L12 20 H15 M25 20 H28 L32 25 M12 30 H19" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="27.5" cy="30" r="1.7" fill="#e8bd4a" />
+                    </svg><span>AssetTracker</span></li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="job"><h3 data-vi="Kỹ sư thiết kế phần cứng">Hardware Design Engineer</h3><p>04/2025 - 05/2026</p></div>
+          <p class="company" data-vi="Công ty CP Karofi Việt Nam">Karofi Vietnam JSC</p>
+          <ul class="products">
           <li><svg class="product-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M12 6 H28 L31 9 V29 L28 32 H12 L9 29 V9 Z" stroke="#0f2fa8" stroke-width="1.8" stroke-linejoin="round" />
                     <path d="M15 24 L18 21 L15 18 L21 12 L25 16 L22 19 L25 22 L22 25" stroke="#0f2fa8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
@@ -330,7 +366,8 @@
                     <circle cx="21.5" cy="18" r="2" fill="#e8bd4a" />
                     <circle cx="27" cy="10" r="1.8" fill="#e8bd4a" />
                   </svg><span data-vi="Máy pha cà phê">Coffee machine</span></li>
-        </ul>
+          </ul>
+        </div>
       </section>
     </div>
   </main>
