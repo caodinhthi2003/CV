@@ -166,7 +166,7 @@
     .main p, dd { color: var(--muted); }
     .intro { font-size: 1.0625rem; }
 
-    dl div { display: grid; grid-template-columns: 160px 1fr; gap: 16px; padding: 6px 0; border-bottom: 1px solid var(--rule); }
+    dl div { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 5px 0; border-bottom: 1px solid var(--rule); }
     dl div:last-child { border-bottom: 0; padding-bottom: 0; }
     dt { font-weight: 600; }
 
@@ -215,14 +215,14 @@
     @keyframes pulse { 30%, 100% { background-position: calc(100% + 60px) 0; } }
 
     /* short laptop screens: keep it on one page */
-    @media screen and (min-width: 861px) and (max-height: 860px) {
+    @media screen and (min-width: 861px) and (max-height: 960px) {
       html { font-size: 14px; }
       body { padding: 12px; }
       .side { padding: 32px 36px 24px; }
       .side section { margin-top: 16px; }
       .chip { margin-bottom: 24px; }
       .main { padding: 64px 48px 26px; gap: 16px; }
-      dl div { padding: 4px 0; }
+      dl div { padding: 3px 0; }
       .role + .role { margin-top: 12px; padding-top: 12px; }
     }
 
@@ -249,9 +249,9 @@
       .sheet { max-width: none; height: 296mm; grid-template-columns: 68mm 1fr; border-radius: 0; box-shadow: none; }
       .side { padding: 14mm 8mm; }
       .main { justify-content: space-evenly; padding: 10mm; }
-      dl div { padding: 3mm 0; }
+      dl div { padding: 2mm 0; }
       .side section { margin-top: 11mm; }
-      dl div { grid-template-columns: 32mm 1fr; }
+      dl div { grid-template-columns: 40mm 1fr; }
       .lang { display: none; }
     }
   </style>
@@ -287,13 +287,15 @@
       <section>
         <h2><span data-vi="Kỹ năng kỹ thuật">Technical skills</span><i></i></h2>
         <dl>
-          <div><dt data-vi="Mạch nguồn">Power supply</dt><dd data-vi="Flyback cách ly, AC-DC không cách ly, DC-DC, LDO">Isolated flyback, non-isolated AC-DC, DC-DC, LDO</dd></div>
-          <div><dt data-vi="MCU và firmware">MCU and firmware</dt><dd data-vi="STM32, WCH, Nuvoton, Renesas, firmware sản phẩm, IoT">STM32, WCH, Nuvoton, Renesas, production firmware, IoT</dd></div>
-          <div><dt data-vi="Động cơ và tải">Motors and loads</dt><dd data-vi="BLDC, ESC, điều khiển triac AC, tải nhiệt">BLDC, ESC, triac AC control, heating loads</dd></div>
-          <div><dt data-vi="PCB và kiểm thử">PCB and testing</dt><dd data-vi="PCB từ 4 lớp, EMC, an toàn điện, đo kiểm, debug">4+ layer PCB, EMC, electrical safety, lab debugging</dd></div>
-          <div><dt data-vi="Thiết kế">Design tools</dt><dd>Altium, KiCad, EasyEDA, Onshape</dd></div>
-          <div><dt data-vi="Giao tiếp">Interfaces</dt><dd>USB, CAN, RS485</dd></div>
-          <div><dt data-vi="Sản xuất">Production</dt><dd data-vi="DFM, tối ưu BOM, jig test">DFM, BOM optimization, test jigs</dd></div>
+          <div><dt data-vi="Thiết kế mạch">Circuit design</dt><dd data-vi="Buck, boost, flyback, điều khiển BLDC, điều khiển AC">Buck, boost, flyback, BLDC drive, AC control</dd></div>
+          <div><dt data-vi="Thiết kế PCB">PCB design</dt><dd data-vi="PCB từ 4 lớp, kiểm soát trở kháng">4+ layer boards, impedance control</dd></div>
+          <div><dt data-vi="Bring-up và debug">Bring-up and debug</dt><dd data-vi="Bring-up mạch, phân tích nguyên nhân gốc và lỗi hỏng, debug tại lab">Bring-up, root cause and failure analysis, lab debugging</dd></div>
+          <div><dt>EMC</dt><dd data-vi="Thiết kế EMI/EMC theo EN 55032 Class A và B">EMI/EMC design to EN 55032 Class A and B</dd></div>
+          <div><dt data-vi="Giao tiếp">Interfaces</dt><dd>Ethernet, USB, CAN, RS485, RS232</dd></div>
+          <div><dt data-vi="Phát triển sản phẩm">Product development</dt><dd data-vi="EVT, DVT, PVT, MP (sản xuất hàng loạt)">EVT, DVT, PVT, MP</dd></div>
+          <div><dt data-vi="EDA và mô phỏng">EDA and simulation</dt><dd>Altium, KiCad, EasyEDA, LTspice</dd></div>
+          <div><dt data-vi="CAD 3D">3D CAD</dt><dd>Onshape, SolidCraft, CadQuery</dd></div>
+          <div><dt data-vi="Văn phòng">Office</dt><dd>Word, Excel, PowerPoint</dd></div>
         </dl>
       </section>
       <section>
