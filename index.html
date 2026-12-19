@@ -163,12 +163,13 @@
       padding: 72px 48px 36px;
     }
 
-    .main p, dd { color: var(--muted); }
+    .main p { color: var(--muted); }
     .intro { font-size: 1.0625rem; }
 
-    dl div { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 5px 0; border-bottom: 1px solid var(--rule); }
-    dl div:last-child { border-bottom: 0; padding-bottom: 0; }
-    dt { font-weight: 600; }
+    .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 36px; }
+    .skills h3 { margin-bottom: 4px; color: var(--cobalt); }
+    .skills li { position: relative; padding: 2px 0 2px 16px; color: var(--muted); }
+    .skills li::before { content: ""; position: absolute; left: 0; top: calc(0.775em - 1px); width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
 
     .job { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 20px; }
     h3 { font: 700 1.125rem/1.35 var(--display); }
@@ -221,9 +222,8 @@
       .side { padding: 32px 36px 24px; }
       .side section { margin-top: 16px; }
       .chip { margin-bottom: 24px; }
-      .main { padding: 52px 48px 18px; gap: 11px; }
+      .main { padding: 58px 48px 24px; gap: 18px; }
       .lang { top: 6px; }
-      dl div { padding: 2px 0; }
       .products { margin-top: 6px; }
       .role + .role { margin-top: 9px; padding-top: 9px; }
     }
@@ -239,7 +239,7 @@
     }
 
     @media (max-width: 480px) {
-      dl div { grid-template-columns: 1fr; gap: 0; }
+      .skills { grid-template-columns: 1fr; }
       .products { display: grid; grid-template-columns: 1fr 1fr; }
     }
 
@@ -251,9 +251,8 @@
       .sheet { max-width: none; height: 296mm; grid-template-columns: 68mm 1fr; border-radius: 0; box-shadow: none; }
       .side { padding: 14mm 8mm; }
       .main { justify-content: space-evenly; padding: 10mm; }
-      dl div { padding: 2mm 0; }
+      .skills { gap: 8mm; }
       .side section { margin-top: 11mm; }
-      dl div { grid-template-columns: 40mm 1fr; }
       .lang { display: none; }
     }
   </style>
@@ -293,19 +292,42 @@
       </section>
       <section>
         <h2><span data-vi="Kỹ năng kỹ thuật">Technical skills</span><i></i></h2>
-        <dl>
-          <div><dt data-vi="Thiết kế mạch">Circuit design</dt><dd data-vi="Buck, boost, flyback, điều khiển BLDC, điều khiển AC">Buck, boost, flyback, BLDC drive, AC control</dd></div>
-          <div><dt data-vi="Thiết kế PCB">PCB design</dt><dd data-vi="PCB từ 4 lớp, kiểm soát trở kháng">4+ layer boards, impedance control</dd></div>
-          <div><dt data-vi="Vi điều khiển">Microcontrollers</dt><dd>STM32, ESP32, WCH, Renesas, Nuvoton</dd></div>
-          <div><dt data-vi="Lập trình">Programming</dt><dd data-vi="C nhúng (BARR-C:2018), Python, Git">Embedded C (BARR-C:2018), Python, Git</dd></div>
-          <div><dt data-vi="Giao tiếp">Interfaces</dt><dd>UART, SPI, I2C, USB, CAN, RS485, RS232, Ethernet</dd></div>
-          <div><dt data-vi="Không dây">Wireless</dt><dd>Wi-Fi, BLE, LTE/4G, GNSS</dd></div>
-          <div><dt data-vi="Bring-up và debug">Bring-up and debug</dt><dd data-vi="Bring-up mạch, phân tích nguyên nhân gốc">Board bring-up, root cause and failure analysis</dd></div>
-          <div><dt data-vi="EMC và an toàn điện">EMC and safety</dt><dd data-vi="EN 55032 Class A và B, IEC 60335">EN 55032 Class A and B, IEC 60335</dd></div>
-          <div><dt data-vi="Phát triển sản phẩm">Product development</dt><dd data-vi="EVT, DVT, PVT, MP, DFM, DFT, quản lý BOM">EVT, DVT, PVT, MP, DFM, DFT, BOM management</dd></div>
-          <div><dt data-vi="Công cụ thiết kế">Design tools</dt><dd>Altium, KiCad, EasyEDA, LTspice, Onshape, SolidCraft, CadQuery</dd></div>
-          <div><dt data-vi="Văn phòng">Office</dt><dd>Word, Excel, PowerPoint</dd></div>
-        </dl>
+        <div class="skills">
+          <div>
+            <h3 data-vi="Thiết kế phần cứng">Hardware design</h3>
+            <ul>
+              <li data-vi="Buck, boost, flyback, điều khiển BLDC, AC">Buck, boost, flyback, BLDC, AC control</li>
+              <li data-vi="PCB từ 4 lớp, kiểm soát trở kháng">4+ layer PCB, impedance control</li>
+              <li data-vi="EMC: EN 55032 Class A và B">EMC: EN 55032 Class A and B</li>
+              <li data-vi="An toàn điện: IEC 60335">Electrical safety: IEC 60335</li>
+              <li data-vi="Bring-up, phân tích nguyên nhân gốc">Bring-up, root cause and failure analysis</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-vi="Firmware và kết nối">Firmware and connectivity</h3>
+            <ul>
+              <li>STM32, ESP32, WCH, Renesas, Nuvoton</li>
+              <li data-vi="C nhúng (BARR-C:2018), Python, Git">Embedded C (BARR-C:2018), Python, Git</li>
+              <li>UART, SPI, I2C, USB, CAN, RS485, RS232, Ethernet</li>
+              <li>Wi-Fi, BLE, LTE/4G, GNSS</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-vi="Phát triển sản phẩm">Product development</h3>
+            <ul>
+              <li>EVT, DVT, PVT, MP</li>
+              <li data-vi="DFM, DFT, quản lý BOM">DFM, DFT, BOM management</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-vi="Công cụ">Tools</h3>
+            <ul>
+              <li>Altium, KiCad, EasyEDA, LTspice</li>
+              <li>Onshape, SolidCraft, CadQuery</li>
+              <li>Word, Excel, PowerPoint</li>
+            </ul>
+          </div>
+        </div>
       </section>
       <section>
         <h2><span data-vi="Kinh nghiệm">Experience</span><i></i></h2>
